@@ -17,7 +17,7 @@
 </head>
 <body>
 <h1>WaslBuzzed — Privacy Policy</h1>
-<p><strong>Last updated: 22 November 2026</strong></p>
+<p><strong>Last updated: 29 November 2026</strong></p>
 <p>This describes what WaslBuzzed collects, why, and what you can do about it. Every statement here was checked against what the code actually does. Where the app does less than you might expect, that is said plainly rather than left vague.</p>
 <hr>
 <h2>Who we are</h2>
@@ -34,13 +34,21 @@
 <h3>If you record a trip and add photos</h3>
 <p>This is the part that deserves the most detail.</p>
 <ul><li><strong>Photos you upload.</strong> The copy we keep is re-encoded and carries <strong>no EXIF metadata at all</strong> — no location, no camera, no timestamp</li><li><strong>Location read from the photo.</strong> If a photo carries GPS coordinates, we read them <strong>once</strong>, to check whether the photo was taken in the country you said you visited. The coordinates are kept alongside the photo record as the evidence for that check, and are <strong>never shown to anyone, never sent to another user, and never included in any API response</strong></li><li><strong>The date the photo was taken and the camera model</strong>, for the same check</li><li><strong>A fingerprint of the image</strong>, so the same picture uploaded by two people can be spotted</li></ul>
-<p>We do <strong>not</strong> track your location. We do not use background location. We read what is already inside a photo you chose to upload, for one purpose, and that purpose is to confirm a country.</p>
+<h3>If you confirm a visit you are making today</h3>
+<ul><li>The app asks your permission, then reads your phone&#x27;s position <strong>once</strong> and sends it to our server to check that it is inside the country you chose</li><li>The position is <strong>not stored</strong>. We keep only that the visit was confirmed this way</li></ul>
+<h3>Videos and country photos</h3>
+<ul><li>A video added as proof of a trip is seen by you and by the people who approve it</li><li>A photo or video you offer for a country&#x27;s page is shown to everyone once approved. Photos are stripped of all metadata, and the filming location is removed from videos</li></ul>
+<p>We do <strong>not</strong> track your location and we do not use background location. Location is used for one purpose: to confirm a country, either from your phone when you ask for it or from a photo you chose to upload.</p>
 <h3>If you go live</h3>
 <p>Live video is between you and people you have already added — family, or friends and family if you choose that. <strong>It is never public and a stranger can never watch.</strong> The server checks who you are before it will let you in, and a viewer is only ever able to receive: the permission to send is not given to anyone but you.</p>
 <ul><li><strong>Nothing is recorded.</strong> Not by us, not on the server, not anywhere. When you stop, there is nothing left — no file, no copy, nothing to watch later and nothing for us to hand over</li><li>The video does not pass through our servers in a form we keep. It goes through LiveKit, which carries it between the people watching</li><li>We keep the <strong>fact</strong> that a broadcast happened: who was live, when, for how long, and how many people watched. Not what was in it</li><li>Your camera and microphone are used <strong>only while you are broadcasting</strong>, and only after you have said yes. A person watching needs neither</li><li>An account that has not given a year of birth, or that belongs to somebody under 13, can only broadcast to <strong>family</strong></li></ul>
 <h3>If you post a story</h3>
 <p>A story is a video of up to two minutes. Unlike live video, <strong>a story is recorded and stored</strong> — that is what makes it a story rather than a broadcast.</p>
 <ul><li><strong>It disappears after 24 hours.</strong> Then the file is deleted from storage, not merely hidden</li><li><strong>Unless a great many people watch it.</strong> A story that reaches one million views within 30 days is kept indefinitely instead of expiring</li><li><strong>You can delete any story of yours at any time</strong>, however many people watched it and whether or not it was kept. Deleting your account deletes all of them, and their files</li><li><strong>You choose who sees it:</strong> friends and family, or everyone using the app. There is no anonymous or web link — a story never leaves the app</li><li><strong>An account belonging to somebody under 13, or with no year of birth given, cannot post publicly at all.</strong> Those stories are friends-and-family only, decided when the story is saved and not changeable afterwards</li><li>We store the video, the caption, how long it is, and <strong>which accounts watched it</strong> — one row per person, so a view count cannot be inflated. Who watched is never shown to anyone, including the author</li></ul>
+<h3>If you send a message</h3>
+<p>What you write to friends and family is stored on our server so that they can read it. It is kept 90 days at most, and goes when either account is deleted. You can delete what you sent. A reviewer reads a message only when its reader reports it. Messages travel over an encrypted connection but are <strong>not</strong> end-to-end encrypted. When the app is closed, your phone is told who wrote to you, never what.</p>
+<h3>If you create a room</h3>
+<p>Its name and settings are kept until an admin deletes it. Cameras in a room are live only: nothing is recorded.</p>
 <h3>If you report a story</h3>
 <p>Anyone can report a story. We keep who reported it, why, and the decision. Reports from several people take a story out of everyone else&#x27;s feed while a person reviews it; a report that a child is in danger takes it out immediately. A story taken down has its video <strong>deleted</strong>, not just hidden.</p>
 <p>Reports are not shown to the person who was reported.</p>
@@ -53,7 +61,7 @@
 <ul><li>IP address, in server logs</li><li>A device identifier, used to notice two accounts playing a ranked game from one phone</li></ul>
 <hr>
 <h2>What we do <strong>not</strong> collect</h2>
-<ul><li>Contacts, calendar, or your camera roll beyond the photo you pick</li><li>Your camera or microphone at any time other than while you are live</li><li>Background or continuous location</li><li>Advertising identifiers</li><li>Analytics from a third party</li></ul>
+<ul><li>Contacts, calendar, or your camera roll beyond the photo you pick</li><li>Your camera or microphone at any time other than while you are live</li><li>Background or continuous location, or any position you did not ask us to check</li><li>Advertising identifiers</li><li>Analytics from a third party</li></ul>
 <p>There is no advertising in WaslBuzzed and no third-party analytics SDK.</p>
 <hr>
 <h2>Who we share it with</h2>
@@ -67,6 +75,7 @@
 <tr><td>Email delivery</td><td>Your address and the invitation text, if you send one</td></tr>
 <tr><td>Live video</td><td>The picture and sound while you are live, carried and not kept</td></tr>
 </tbody></table>
+<p>The exchange rates on country pages are a public daily file that our server downloads. Nothing about you is sent to get it.</p>
 <p>Some of these may be outside your country. Where GDPR applies, transfers rely on the provider&#x27;s Standard Contractual Clauses.</p>
 <hr>
 <h2>What other users can see</h2>
@@ -80,8 +89,10 @@
 <tr><td>Advice you wrote</td><td>Year of birth</td></tr>
 <tr><td>Stories you posted, to the audience you chose</td><td>Which accounts watched your story</td></tr>
 <tr><td>That you were live, to friends and family</td><td>Any recording of a broadcast — none is made</td></tr>
+<tr><td>A message, to the person you sent it to</td><td>Your messages, to anybody else, unless reported</td></tr>
 <tr><td>Photos you added to a trip</td><td>Why you travelled (trip type)</td></tr>
 </tbody></table>
+<p><strong>Who is online, and members by country.</strong> Other registered adults can browse the members of each country: your display name, profile photo and travel badge, and whether you are online now. You are listed even while you are not using the app, but the time you were last seen is not shown. They can send you a friend request, and invite you to play while you are online. Each country also shows how many accounts it has, as a number only. Guests and children are not listed to strangers; friends and family see each other. Blocking somebody hides you from them.</p>
 <p>A trip marked <strong>medical</strong> is never shown publicly, whatever privacy setting you choose. That is enforced when it is saved, not filtered when it is read.</p>
 <hr>
 <h2>How long we keep it</h2>
